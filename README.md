@@ -14,14 +14,7 @@
 التحليل المتقدم (Advanced SQL using Window Functions)
 
 تلخيص النتائج وعرضها في Dashboard
-
-## 🧱 هيكل المشروع (Project Structure)
-hospital_analysis_sql_project/
-│
-├── schema.sql              # إنشاء الجدول وهيكل البيانات
-├── data_cleaning.sql       # تنظيف البيانات ومعالجة القيم الناقصة والمكررات
-├── data_exploration.sql    # تحليل استكشافي للمستشفيات والأداء العام
-├── advanced_analysis.sql   # تحليلات متقدمة وترتيب المستشفيات ومتابعة الأداء
+تحليلات متقدمة وترتيب المستشفيات ومتابعة الأداء
  
 
 🧹 1. Data Cleaning (تنظيف البيانات)
@@ -122,4 +115,5 @@ Business Insight Reporting
 ## 👨‍💻 Author
 
 Marwan Eslam
+
  Data Analyst | Machine Learning Enthusiast
